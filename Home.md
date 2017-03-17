@@ -1,4 +1,5 @@
-# Augmented Reality through Interactive Graphics
+# Augmented Reality with Physics based Interaction using Edge Detection 
+__Augmented Reality through Interactive Graphics__
 
 Augmented reality through the use of interactive web graphics.
 A JavaScript application that will take a stream of images and process them to allow graphics to interact with the images. Through edge detection, computer generated shapes among other objects will be able to interact with images of the real-world.
